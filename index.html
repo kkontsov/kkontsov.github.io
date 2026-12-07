@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kirill Kontsov — Technical Artist · 3D Generalist</title>
+  <meta name="description" content="Портфолио Кирилла Концова: Technical Artist и 3D Generalist. Рендер, шейдинг, свет, игровые ассеты, анимация.">
+  <meta property="og:title" content="Kirill Kontsov — Technical Artist · 3D Generalist">
+  <meta property="og:image" content="assets/img/full/mustang-2.webp">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23e9b44c'%3EKK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="nav">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Kirill Kontsov">
+      <span class="brand-mark">КК</span>
+      <span class="brand-text"><strong>Kirill Kontsov</strong><small>Technical Artist</small></span>
+    </a>
+    <nav class="site-nav nav__links" id="navLinks">
+      <a href="#studios" data-i18n="nav.studios">Студии</a>
+      <a href="#showreel" data-i18n="nav.showreel">Шоурил</a>
+      <a href="#freelance" data-i18n="nav.freelance">Фриланс</a>
+      <a href="#personal" data-i18n="nav.personal">Личные проекты</a>
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      <a class="header-cta" href="#contact"><span class="status-dot" aria-hidden="true"></span><span data-i18n="header.cta">На связи</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"><img id="heroImg" alt="" fetchpriority="high"></div>
+    <div class="hero-container hero-inner">
+      <p class="hero-eyebrow reveal"><span class="eyebrow-dot"></span><span data-i18n="hero.eyebrow">Портфолио · 2012 — 2026</span></p>
+      <h1 class="hero-title" id="heroName"></h1>
+      <div class="hero-meta reveal" data-delay="2">
+        <div class="hero-role">
+          <p class="role" data-p="role">Technical Artist / 3D Generalist</p>
+          <p class="hero-lead" data-p="tagline"></p>
+        </div>
+        <div class="hero-actions">
+          <a class="hbtn hbtn-primary" href="#studios"><span data-i18n="hero.works">Смотреть работы</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="hbtn hbtn-ghost" id="cvBtnHero" download><span data-i18n="hero.cv">Скачать CV</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-foot reveal" data-delay="3">
+        <div class="hero-avail"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.status">Открыт к удалённому сотрудничеству</span></div>
+        <ul class="hero-stats">
+          <li><strong data-p="statYears">10+</strong><span data-i18n="stats.years">лет в 3D</span></li>
+          <li><strong id="statStudios">6</strong><span data-i18n="stats.studios">студий</span></li>
+          <li><strong data-p="statTA">4+</strong><span data-i18n="stats.ta">года в Tech Art</span></li>
+          <li><strong id="statWorks">—</strong><span data-i18n="stats.works">работ</span></li>
+        </ul>
+        <a class="scroll-cue" href="#studios" aria-label="Scroll"><span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee--skills" data-marquee="skills" aria-hidden="true"></div>
+
+  <!-- STUDIOS -->
+  <section class="section" id="studios">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="h2" data-i18n="studios.title">Опыт работы в студиях</h2>
+        <p class="muted" data-i18n="studios.sub">От последнего места работы к первому. Нажмите на любую работу, чтобы открыть её на весь экран.</p>
+      </div>
+      <div id="studioList"></div>
+    </div>
+  </section>
+
+  <!-- SHOWREEL -->
+  <section class="section section--alt" id="showreel">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="h2" data-i18n="reel.title">Шоурил</h2>
+        <p class="muted" data-i18n="reel.sub">Работы в движении — 1 минута 15 секунд.</p>
+      </div>
+      <div class="reel"><video id="reelVideo" controls preload="none" playsinline></video></div>
+    </div>
+  </section>
+
+  <!-- FREELANCE -->
+  <section class="section" id="freelance">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="h2" data-i18n="freelance.title">Фриланс</h2>
+        <p class="muted" data-i18n="freelance.sub">Коммерческие проекты на фрилансе.</p>
+      </div>
+      <div class="cards" id="freelanceGrid"></div>
+    </div>
+  </section>
+
+  <!-- PERSONAL -->
+  <section class="section section--alt" id="personal">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="h2" data-i18n="personal.title">Личные проекты</h2>
+        <p class="muted" data-i18n="personal.sub">Работы, сделанные для себя: персонажи, автомобили, интерьеры и окружение.</p>
+      </div>
+      <div class="cards cards--feature" id="personalGrid"></div>
+    </div>
+  </section>
+
+  <div id="extraSections"></div>
+
+  <!-- ABOUT -->
+  <section class="section ab-section" id="about">
+    <div class="wrap">
+      <div class="ab-head">
+        <p class="ab-label"><span>05</span><b data-i18n="about.label">О себе</b></p>
+        <h2 class="ab-title reveal" data-i18n-html="about.title">Между артом<br>и технологиями</h2>
+      </div>
+      <div class="about-grid">
+        <figure class="about-media reveal">
+          <div class="about-media-frame"><img id="aboutImg" alt="Rodney" loading="lazy"></div>
+          <figcaption><span id="aboutCapT"></span><span id="aboutCapM"></span></figcaption>
+        </figure>
+        <div class="about-body" id="aboutBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee--skills" data-marquee="tools" aria-hidden="true"></div>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Открыт к предложениям · удалённо</p>
+      <h2 class="contact__title" data-i18n="contact.title">Давайте работать вместе</h2>
+      <a class="contact__mail" id="mailBig"></a>
+      <div class="contact__list" id="contactList"></div>
+      <a class="btn btn--accent" id="cvBtn" download data-i18n="contact.cv">Скачать резюме (PDF)</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span>© <span id="year"></span> <span data-p="name"></span></span>
+    <a href="#top" data-i18n="footer.top">Наверх ↑</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="lb__top">
+    <div class="lb__info">
+      <div class="lb__title" id="lbTitle"></div>
+      <div class="lb__desc" id="lbDesc"></div>
+    </div>
+    <div class="lb__counter" id="lbCounter"></div>
+    <button class="lb__close" id="lbClose" aria-label="Close">✕</button>
+  </div>
+  <div class="lb__stage" id="lbStage"></div>
+  <button class="lb__nav lb__nav--prev" id="lbPrev" aria-label="Previous">‹</button>
+  <button class="lb__nav lb__nav--next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb__strip" id="lbStrip"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
